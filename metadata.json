@@ -1,0 +1,6 @@
+{
+  "name": "Neo Ninja Bros",
+  "description": "Juego de plataformas retro estilo Super Mario Bros en una ciudad futurista de noche protagonizado por un niño ninja, con bloques sorpresa, monedas de oro, babosas verdes y bandera final.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
